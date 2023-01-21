@@ -2,6 +2,6 @@
 
 Attendees: Jeremie
 
--task
--task
--task
+-task \n
+-task \n
+-task \n
